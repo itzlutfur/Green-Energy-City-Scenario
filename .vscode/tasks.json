@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build green_energy_scene",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "green_energy_scene.cpp",
+        "-o",
+        "green_energy_scene",
+        "-lfreeglut",
+        "-lopengl32",
+        "-lglu32"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
