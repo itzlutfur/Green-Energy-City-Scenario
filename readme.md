@@ -30,3 +30,5 @@ g++ green_energy_scene.cpp -lGL -lGLU -lglut -o green_energy_scene
 
 ## Project Layout
 - [green_energy_scene.cpp](green_energy_scene.cpp) — complete scene setup, rendering callbacks, and animation loop.
+
+![alt text](image.png)
